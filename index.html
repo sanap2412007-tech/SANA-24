@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Sana, a 3rd-semester Computer Science and Engineering student at RYMEC, Ballari (VTU). Built using pure HTML5 and CSS3.">
+  <title>Sana | Computer Science Engineering Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Accessible skip link for keyboard users -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ==================== HEADER & NAVIGATION ==================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Sana Portfolio Home">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span class="brand-text">Sana</span>
+      </a>
+
+      <!-- CSS-only mobile navigation toggle (visually hidden checkbox, keyboard accessible) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#certifications" class="nav-link">Achievements</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main id="main-content">
+    <!-- ========== 1. HOME / HERO SECTION ========== -->
+    <section id="home" class="hero section" aria-labelledby="hero-heading">
+      <!-- Pure CSS decorative background shapes -->
+      <div class="hero-shapes" aria-hidden="true">
+        <span class="shape shape-blob-1"></span>
+        <span class="shape shape-blob-2"></span>
+        <span class="shape shape-ring"></span>
+        <span class="shape shape-dots"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-badge">B.E. Computer Science &amp; Engineering &bull; 3rd Semester</p>
+          <h1 id="hero-heading" class="hero-title">Hello, I'm <span class="gradient-text">Sana</span></h1>
+          <p class="hero-headline">Computer Science Engineering Student | Aspiring Software Developer</p>
+          <p class="hero-intro">
+            I am a Computer Science Engineering student passionate about programming, technology and building meaningful digital experiences. I enjoy exploring new technologies, developing my technical skills, solving problems and transforming creative ideas into practical solutions.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore My Work</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+
+          <ul class="hero-meta" aria-label="Academic Summary">
+            <li><strong>College:</strong> RYMEC, Ballari</li>
+            <li><strong>University:</strong> VTU</li>
+            <li><strong>Location:</strong> Karnataka, India</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-frame">
+            <div class="avatar-orbit" aria-hidden="true"></div>
+            <!--
+              PROFILE PHOTO PLACEHOLDER:
+              By default, the styled "S" initials avatar is displayed.
+              To add a photograph later, save your photo in the images/ folder
+              (for example, images/sana-profile.jpg), uncomment the <img> tag below,
+              and remove or hide the .avatar-initials div.
+            -->
+            <!-- <img src="images/sana-profile.jpg" alt="Portrait of Sana, Computer Science Engineering student" class="avatar-img"> -->
+            <div class="avatar-circle" role="img" aria-label="Circular profile avatar with S initial for Sana">
+              <span class="avatar-initials" aria-hidden="true">S</span>
+              <span class="avatar-caption">Sana &bull; CSE</span>
+            </div>
+            <span class="floating-pill pill-top" aria-hidden="true">HTML5 &amp; CSS3</span>
+            <span class="floating-pill pill-bottom" aria-hidden="true">C &amp; Java</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 2. ABOUT SECTION ========== -->
+    <section id="about" class="about section section-alt" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Get To Know Me</span>
+          <h2 id="about-heading" class="section-title">About Me</h2>
+          <p class="section-subtitle">
+            Building a strong engineering foundation one line of code at a time.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story card">
+            <h3>My Journey in Computer Science</h3>
+            <p>
+              I am currently pursuing a Bachelor of Engineering (B.E.) in Computer Science and Engineering in my third semester at Rao Bahadur Y. Mahabaleshwarappa Engineering College (RYMEC), Ballari, affiliated with Visvesvaraya Technological University (VTU).
+            </p>
+            <p>
+              As an undergraduate learner, I am focused on understanding core computer science fundamentals—from structured programming and data structures to clean, accessible web design. I believe consistent practice, curiosity, and attention to detail are key to growing into a capable software developer.
+            </p>
+            <div class="about-details-grid">
+              <div class="detail-item">
+                <span class="detail-label">Degree</span>
+                <span class="detail-value">B.E. in CSE</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Semester</span>
+                <span class="detail-value">3rd Semester</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Institution</span>
+                <span class="detail-value">RYMEC, Ballari</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">University</span>
+                <span class="detail-value">VTU, Karnataka</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-interests card">
+            <h3>Core Interests &amp; Focus Areas</h3>
+            <ul class="interest-list">
+              <li class="interest-item">
+                <span class="interest-icon" aria-hidden="true">&#128187;</span>
+                <div>
+                  <h4>Programming &amp; Technology</h4>
+                  <p>Exploring how software works under the hood and writing clear, maintainable code.</p>
+                </div>
+              </li>
+              <li class="interest-item">
+                <span class="interest-icon" aria-hidden="true">&#127760;</span>
+                <div>
+                  <h4>Web Development</h4>
+                  <p>Crafting responsive, accessible user interfaces with semantic HTML5 and modern CSS3.</p>
+                </div>
+              </li>
+              <li class="interest-item">
+                <span class="interest-icon" aria-hidden="true">&#128218;</span>
+                <div>
+                  <h4>Learning New Programming Languages</h4>
+                  <p>Expanding beyond C and Java to strengthen versatility across different paradigms.</p>
+                </div>
+              </li>
+              <li class="interest-item">
+                <span class="interest-icon" aria-hidden="true">&#129513;</span>
+                <div>
+                  <h4>Problem-Solving</h4>
+                  <p>Breaking complex challenges into logical steps through algorithmic thinking.</p>
+                </div>
+              </li>
+              <li class="interest-item">
+                <span class="interest-icon" aria-hidden="true">&#10024;</span>
+                <div>
+                  <h4>Continuous Learning</h4>
+                  <p>Developing academic concepts into practical, real-world student projects.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 3. TECHNICAL SKILLS SECTION ========== -->
+    <section id="skills" class="skills section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">What I'm Learning &amp; Building With</span>
+          <h2 id="skills-heading" class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">
+            An honest snapshot of my current foundational skills as a 3rd-semester CSE student.
+          </p>
+        </div>
+
+        <!--
+          EDITABLE SKILL INDICATORS:
+          Update the percentage inside style="--skill-level: XX%;" and the visible text
+          inside .skill-percent and .skill-level-tag to reflect your growing proficiency.
+        -->
+        <div class="skills-grid">
+          <article class="skill-card card">
+            <div class="skill-top">
+              <div class="skill-title-group">
+                <span class="skill-badge" aria-hidden="true">01</span>
+                <h3>HTML5</h3>
+              </div>
+              <span class="skill-level-tag">Foundational</span>
+            </div>
+            <p class="skill-desc">Semantic structure, accessible forms, landmarks, and clean document markup.</p>
+            <div class="skill-meter-header">
+              <span>Current Comfort</span>
+              <span class="skill-percent">75%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-label="HTML5 skill level" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+              <span class="skill-fill" style="--skill-level: 75%;"></span>
+            </div>
+          </article>
+
+          <article class="skill-card card">
+            <div class="skill-top">
+              <div class="skill-title-group">
+                <span class="skill-badge" aria-hidden="true">02</span>
+                <h3>CSS3</h3>
+              </div>
+              <span class="skill-level-tag">Foundational</span>
+            </div>
+            <p class="skill-desc">Flexbox, CSS Grid, responsive media queries, custom properties, and CSS transitions.</p>
+            <div class="skill-meter-header">
+              <span>Current Comfort</span>
+              <span class="skill-percent">70%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-label="CSS3 skill level" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+              <span class="skill-fill" style="--skill-level: 70%;"></span>
+            </div>
+          </article>
+
+          <article class="skill-card card">
+            <div class="skill-top">
+              <div class="skill-title-group">
+                <span class="skill-badge" aria-hidden="true">03</span>
+                <h3>C Programming</h3>
+              </div>
+              <span class="skill-level-tag">Academic Core</span>
+            </div>
+            <p class="skill-desc">Control flow, functions, arrays, pointers, structures, and foundational problem-solving.</p>
+            <div class="skill-meter-header">
+              <span>Current Comfort</span>
+              <span class="skill-percent">65%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-label="C Programming skill level" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+              <span class="skill-fill" style="--skill-level: 65%;"></span>
+            </div>
+          </article>
+
+          <article class="skill-card card">
+            <div class="skill-top">
+              <div class="skill-title-group">
+                <span class="skill-badge" aria-hidden="true">04</span>
+                <h3>Java</h3>
+              </div>
+              <span class="skill-level-tag">Beginner &ndash; Intermediate</span>
+            </div>
+            <p class="skill-desc">Object-oriented concepts, classes, inheritance, and core data structures practice.</p>
+            <div class="skill-meter-header">
+              <span>Current Comfort</span>
+              <span class="skill-percent">55%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-label="Java skill level" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
+              <span class="skill-fill" style="--skill-level: 55%;"></span>
+            </div>
+          </article>
+
+          <article class="skill-card card">
+            <div class="skill-top">
+              <div class="skill-title-group">
+                <span class="skill-badge" aria-hidden="true">05</span>
+                <h3>JavaScript</h3>
+              </div>
+              <span class="skill-level-tag">Beginner / Learning</span>
+            </div>
+            <p class="skill-desc">Currently learning core syntax, variables, functions, and basic browser scripting.</p>
+            <div class="skill-meter-header">
+              <span>Current Comfort</span>
+              <span class="skill-percent">40%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-label="JavaScript skill level" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">
+              <span class="skill-fill" style="--skill-level: 40%;"></span>
+            </div>
+          </article>
+
+          <article class="skill-card card">
+            <div class="skill-top">
+              <div class="skill-title-group">
+                <span class="skill-badge" aria-hidden="true">06</span>
+                <h3>Git &amp; GitHub</h3>
+              </div>
+              <span class="skill-level-tag">Beginner / Learning</span>
+            </div>
+            <p class="skill-desc">Repositories, commits, basic version tracking, and publishing academic projects online.</p>
+            <div class="skill-meter-header">
+              <span>Current Comfort</span>
+              <span class="skill-percent">50%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-label="Git and GitHub skill level" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+              <span class="skill-fill" style="--skill-level: 50%;"></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 4. MY PROJECTS SECTION ========== -->
+    <section id="projects" class="projects section section-alt" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Academic &amp; Personal Work</span>
+          <h2 id="projects-heading" class="section-title">My Projects</h2>
+          <p class="section-subtitle">
+            Completed web work, ongoing coding practice, and academic project concepts I am actively developing.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card card">
+            <div class="project-thumb">
+              <img src="images/project-portfolio.svg" alt="Illustration preview of Sana's lavender-themed Personal Portfolio Website">
+              <span class="status-badge status-completed">Completed</span>
+            </div>
+            <div class="project-body">
+              <h3>Personal Portfolio Website</h3>
+              <p class="project-desc">
+                A responsive personal portfolio built using HTML5 and CSS3, featuring semantic layout, accessible navigation, lavender aesthetics, and mobile-first responsiveness without any JavaScript or external frameworks.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Flexbox &amp; Grid</li>
+                <li>Responsive Design</li>
+              </ul>
+              <div class="project-footer">
+                <!-- Replace the href below with your actual GitHub repository URL -->
+                <a href="https://github.com/your-github-username/sana-portfolio-html-css" target="_blank" rel="noopener noreferrer" class="project-link">
+                  View on GitHub <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card card">
+            <div class="project-thumb">
+              <img src="images/project-student-management.svg" alt="Illustration preview of the Student Management System dashboard concept">
+              <span class="status-badge status-concept">Academic Concept</span>
+            </div>
+            <div class="project-body">
+              <h3>Student Management System</h3>
+              <p class="project-desc">
+                An academic project concept focused on organising student information and managing student-related records such as enrollment details, semester tracking, and structured record lookup.
+              </p>
+              <ul class="tech-tags" aria-label="Planned technologies">
+                <li>C / Java</li>
+                <li>Data Records</li>
+                <li>File Handling Concept</li>
+              </ul>
+              <div class="project-footer">
+                <!-- Replace the href below with your actual GitHub repository URL -->
+                <a href="https://github.com/your-github-username/student-management-system" target="_blank" rel="noopener noreferrer" class="project-link">
+                  GitHub Repo (Editable) <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card card">
+            <div class="project-thumb">
+              <img src="images/project-smart-waste.svg" alt="Illustration of three smart waste segregation bins connected via IoT sensors">
+              <span class="status-badge status-progress">Concept / In Progress</span>
+            </div>
+            <div class="project-body">
+              <h3>Smart Waste Segregation System</h3>
+              <p class="project-desc">
+                An innovative IoT-based project concept exploring smart waste management and environmental sustainability by categorizing waste types using sensor-assisted automation.
+              </p>
+              <ul class="tech-tags" aria-label="Concept technologies">
+                <li>IoT Concept</li>
+                <li>Sensors</li>
+                <li>Sustainability</li>
+              </ul>
+              <div class="project-footer">
+                <!-- Replace the href below with your actual GitHub repository URL -->
+                <a href="https://github.com/your-github-username/smart-waste-segregation-system" target="_blank" rel="noopener noreferrer" class="project-link">
+                  GitHub Repo (Editable) <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card card">
+            <div class="project-thumb">
+              <img src="images/project-dsa.svg" alt="Illustration of code editor and binary tree data structure nodes">
+              <span class="status-badge status-ongoing">Ongoing Practice</span>
+            </div>
+            <div class="project-body">
+              <h3>Programming and Data Structures</h3>
+              <p class="project-desc">
+                A collection of programming exercises and data structures implementations using C and Java, covering arrays, stacks, queues, linked lists, sorting, and core problem-solving drills.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>C Programming</li>
+                <li>Java</li>
+                <li>Data Structures</li>
+                <li>Algorithms</li>
+              </ul>
+              <div class="project-footer">
+                <!-- Replace the href below with your actual GitHub repository URL -->
+                <a href="https://github.com/your-github-username/programming-and-dsa" target="_blank" rel="noopener noreferrer" class="project-link">
+                  GitHub Repo (Editable) <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 5. EDUCATION SECTION ========== -->
+    <section id="education" class="education section" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Academic Background</span>
+          <h2 id="education-heading" class="section-title">Education</h2>
+          <p class="section-subtitle">
+            My current undergraduate studies and editable placeholders for previous academic milestones.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Current Education -->
+          <article class="timeline-item card">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-header">
+              <span class="timeline-status">Current &bull; 3rd Semester</span>
+              <!-- Update expected graduation year below when needed -->
+              <span class="timeline-year">Expected Graduation: 2028 (Editable)</span>
+            </div>
+            <h3>Bachelor of Engineering (B.E.) &mdash; Computer Science and Engineering</h3>
+            <p class="timeline-org">Rao Bahadur Y. Mahabaleshwarappa Engineering College (RYMEC), Ballari, Karnataka, India</p>
+            <p class="timeline-meta">Affiliated to Visvesvaraya Technological University (VTU)</p>
+            <p class="timeline-desc">
+              Currently in the 3rd Semester, studying core Computer Science subjects including Data Structures, Object-Oriented Programming, and foundational software engineering principles.
+            </p>
+          </article>
+
+          <!-- Previous Education Placeholder 1 (Pre-University) -->
+          <article class="timeline-item card timeline-editable">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-header">
+              <span class="timeline-status">Previous Education (Editable)</span>
+              <span class="timeline-year">[Academic Years: YYYY &ndash; YYYY]</span>
+            </div>
+            <h3>[Qualification: e.g., Pre-University Course (PUC / Class XII)]</h3>
+            <p class="timeline-org">[Pre-University College Name &mdash; Edit Here]</p>
+            <p class="timeline-meta">[Board / Stream &mdash; e.g., Karnataka PU Board, Science (PCMB/PCMC)]</p>
+            <p class="timeline-desc">
+              Placeholder ready for your Pre-University college name, stream, academic years, and optional percentage or highlights.
+            </p>
+          </article>
+
+          <!-- Previous Education Placeholder 2 (High School) -->
+          <article class="timeline-item card timeline-editable">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-header">
+              <span class="timeline-status">Previous Education (Editable)</span>
+              <span class="timeline-year">[Academic Years: YYYY &ndash; YYYY]</span>
+            </div>
+            <h3>[Qualification: e.g., Secondary School (SSLC / Class X)]</h3>
+            <p class="timeline-org">[High School Name &mdash; Edit Here]</p>
+            <p class="timeline-meta">[Board &mdash; e.g., KSEEB / CBSE / ICSE]</p>
+            <p class="timeline-desc">
+              Placeholder ready for your high school name, board qualification, and academic years.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 6. CERTIFICATIONS AND ACHIEVEMENTS SECTION ========== -->
+    <section id="certifications" class="certifications section section-alt" aria-labelledby="certifications-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Growth &amp; Milestones</span>
+          <h2 id="certifications-heading" class="section-title">Certifications &amp; Achievements</h2>
+          <p class="section-subtitle">
+            Dedicated space for upcoming verified certificates, workshops, and academic milestones.
+          </p>
+        </div>
+
+        <!-- Professional Empty State Message -->
+        <div class="empty-state card" role="status">
+          <div class="empty-state-icon" aria-hidden="true">&#127891;</div>
+          <div class="empty-state-content">
+            <h3>No Certifications or Achievements Added Yet</h3>
+            <p>
+              As a 3rd-semester Computer Science Engineering student, I am actively focusing on coursework, coding practice, and hands-on learning. Verified certificates, workshop records, and achievements will be published here as they are completed.
+            </p>
+          </div>
+        </div>
+
+        <!-- Editable Placeholder Categories -->
+        <div class="cert-grid">
+          <article class="cert-card card">
+            <span class="cert-tag">Editable Placeholder</span>
+            <h3>Technical Workshops</h3>
+            <p>[Add workshop title, host institution/RYMEC event, and date]</p>
+          </article>
+
+          <article class="cert-card card">
+            <span class="cert-tag">Editable Placeholder</span>
+            <h3>Programming Certificates</h3>
+            <p>[Add verified C, Java, or Web Development certificate details]</p>
+          </article>
+
+          <article class="cert-card card">
+            <span class="cert-tag">Editable Placeholder</span>
+            <h3>Coding Competitions</h3>
+            <p>[Add hackathon, coding contest, or problem-solving event participation]</p>
+          </article>
+
+          <article class="cert-card card">
+            <span class="cert-tag">Editable Placeholder</span>
+            <h3>College Activities</h3>
+            <p>[Add technical club memberships, seminars, or departmental activities]</p>
+          </article>
+
+          <article class="cert-card card">
+            <span class="cert-tag">Editable Placeholder</span>
+            <h3>Academic Achievements</h3>
+            <p>[Add semester honors, project showcase recognition, or merit awards]</p>
+          </article>
+
+          <article class="cert-card card">
+            <span class="cert-tag">Editable Placeholder</span>
+            <h3>Online Courses</h3>
+            <p>[Add completed NPTEL, Coursera, or foundational CS course records]</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 7. CONTACT SECTION ========== -->
+    <section id="contact" class="contact section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Let's Connect</span>
+          <h2 id="contact-heading" class="section-title">Contact Me</h2>
+          <p class="section-subtitle">
+            Open to learning opportunities, academic collaborations, and student tech discussions.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info card">
+            <h3>Direct Links</h3>
+            <p>
+              Feel free to reach out via email or connect through GitHub and LinkedIn. Update the editable links below in <code>index.html</code> with your personal profile URLs.
+            </p>
+
+            <ul class="contact-links">
+              <li>
+                <span class="contact-label">Email (Editable)</span>
+                <a href="mailto:sana.cse@example.com" class="contact-link">sana.cse@example.com</a>
+              </li>
+              <li>
+                <span class="contact-label">GitHub (Editable)</span>
+                <a href="https://github.com/your-github-username" target="_blank" rel="noopener noreferrer" class="contact-link">github.com/your-github-username</a>
+              </li>
+              <li>
+                <span class="contact-label">LinkedIn (Editable)</span>
+                <a href="https://www.linkedin.com/in/your-linkedin-username" target="_blank" rel="noopener noreferrer" class="contact-link">linkedin.com/in/your-linkedin-username</a>
+              </li>
+              <li>
+                <span class="contact-label">Location</span>
+                <span class="contact-static">RYMEC, Ballari, Karnataka, India</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contact-form-wrap card">
+            <h3>Send a Message</h3>
+            <form class="contact-form" action="#" method="post">
+              <div class="form-group">
+                <label for="contact-name">Your Name</label>
+                <input type="text" id="contact-name" name="name" placeholder="Enter your full name" autocomplete="name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Your Email</label>
+                <input type="email" id="contact-email" name="email" placeholder="you@example.com" autocomplete="email" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+
+              <p class="form-note" role="note">
+                <strong>Note:</strong> Because this portfolio is built strictly with static HTML5 and CSS3 (without JavaScript or a server backend), this form provides the interface layout only. To receive live submissions, connect the form's <code>action</code> attribute to a backend endpoint or an external form service (such as Formspree or Web3Forms).
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 8. FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand footer-logo">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span class="brand-text">Sana</span>
+        </a>
+        <p class="footer-role">Computer Science Engineering Student &bull; RYMEC, Ballari (VTU)</p>
+      </div>
+
+      <ul class="footer-links" aria-label="Social and Contact Links">
+        <li><a href="https://github.com/your-github-username" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/your-linkedin-username" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="mailto:sana.cse@example.com">Email</a></li>
+      </ul>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 Sana. All Rights Reserved.</p>
+        <a href="#home" class="back-to-top">Back to top <span aria-hidden="true">&uarr;</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
